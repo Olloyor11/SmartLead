@@ -36,3 +36,7 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Frontend Maven Plugin ###
+pulsedesk-ui/node/
+pulsedesk-ui/node_modules/
